@@ -44,6 +44,7 @@ Suggests:
     targets,
     testthat (>= 3.0.0)
 VignetteBuilder: knitr
+Additional_repositories: https://max578.r-universe.dev
 Remotes:
     max578/orchestraManifest,
     max578/PESTO

@@ -1,3 +1,8 @@
+# conductoR (development version)
+
+* Attaching the package prints a message: this is a development release, all
+  exports are experimental, and it is not on CRAN.
+
 # conductoR 0.3.0
 
 * New vignette, "Returning results from a run", follows one run on open
